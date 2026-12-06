@@ -1,0 +1,15 @@
+# environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# downloaded models (the scripts fetch these themselves)
+models/
+
+# local files
+context.txt
+*.log
+*.wav
+captions_*.txt

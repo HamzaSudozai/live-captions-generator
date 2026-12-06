@@ -1,0 +1,3 @@
+# Optional: only needed for whisper_captions.py
+-r requirements.txt
+faster-whisper
