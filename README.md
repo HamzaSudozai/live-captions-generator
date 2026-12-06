@@ -5,6 +5,8 @@ draggable overlay. Once the models are downloaded, nothing leaves your machine.
 
 > **Status: early and experimental.** Built and tested on one Windows 11 laptop
 > (4-core Intel i5-8250U, no GPU). See [Limitations](#limitations) before relying on it.
+> <img width="1456" height="816" alt="image" src="https://github.com/user-attachments/assets/e95f4363-fb2b-4f5f-b4f5-2e20d03afab8" />
+
 
 ## How it works
 
